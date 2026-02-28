@@ -1,0 +1,17 @@
+# Rust / Cargo
+/target/
+# Note : Cargo.lock est versionné car c'est une application binaire (builds reproductibles)
+
+# Fichiers de données locaux (ne pas versionner les favoris personnels)
+/.local/
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
